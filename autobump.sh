@@ -1,4 +1,5 @@
 #!/bin/bash
+set -e
 
 BROTLI_VERSION="1.2.1"
 NGINX_DEB_VERSION=`curl -s https://nginx.org/packages/debian/pool/nginx/n/nginx/ |grep '"nginx_' | sed -n "s/^.*\">nginx_\(.*\)\~.*$/\1/p" |sort -Vr |head -1`
