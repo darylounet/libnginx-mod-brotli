@@ -1,4 +1,5 @@
 #!/bin/bash
+set -e
 
 NGINX_PACKAGES_URL=https://nginx.org/packages/mainline
 
